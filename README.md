@@ -204,11 +204,11 @@ fbac7bb54321650960dcfc14e32a0065fee58ac8e4172db8893e91f6771fbfd1b3a5dd742e4ee79b
 ### （一）二维码小助手
   
 #### 1.“二维码小助手”下载地址
-2026年12月新 7.0版本 
-https://github.com/szmj0/update/blob/main/extras/%E4%BA%8C%E7%BB%B4%E7%A0%81%E5%8A%A9%E6%89%8B/QrCode_7.0_20261217.zip
+2026年12月新 7.2版本 
+https://github.com/szmj0/update/blob/main/extras/%E4%BA%8C%E7%BB%B4%E7%A0%81%E5%8A%A9%E6%89%8B/QrCode_v7.2_20261226.zip
 
 #### 2.“二维码小助手”SHA512校验码  
-428dc6570be2e42607146714edf5077a18742907e7e5b94f4191addc8aabcb81cb6123fd5511e48e2ebf04ed4b764c4f36b3fdc0de60594472be4cbc66013149
+00439c1aa2dbb979ec4433117af93bc04549d4e868518d62844956b8d476a5811ec830bc8afb89b2a6a5d04e889e1ad6a4e9b8d4e82e989d73af041c5f207b90
   
 #### 3.“二维码小助手”程序功能
 
